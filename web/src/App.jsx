@@ -1,6 +1,6 @@
 import { useEffect, useState, useMemo, useCallback } from 'react';
 import Fuse from 'fuse.js';
-import { ThemeProvider } from './contexts/ThemeContext';
+import { ThemeProvider } from './contexts/ThemeProvider';
 import { Layout } from './components/Layout';
 import { RepoCard } from './components/RepoCard';
 import styles from './App.module.css';

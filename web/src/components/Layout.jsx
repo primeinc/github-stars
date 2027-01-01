@@ -1,4 +1,4 @@
-import { useTheme } from '../contexts/ThemeContext';
+import { useTheme } from '../contexts/theme';
 import { Sun, Moon, Github } from 'lucide-react';
 import styles from './Layout.module.css';
 

@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "lint": "eslint .",
+    "lint": "eslint . --no-inline-config",
     "preview": "vite preview"
   },
   "dependencies": {
