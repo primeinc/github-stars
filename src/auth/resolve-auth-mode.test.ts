@@ -178,6 +178,6 @@ describe('assertNoMixedAuth — runtime guard', () => {
   it('throws on any unequal pair', () => {
     expect(() =>
       assertNoMixedAuth({ star_fetch_auth: 'github_token', repo_write_auth: 'pat' })
-    ).toThrow();
+    ).toThrow(/Invalid mixed auth boundary/);
   });
 });
